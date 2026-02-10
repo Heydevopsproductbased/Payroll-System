@@ -1,0 +1,7 @@
+Employee: John Manager
+ID: M001
+Department: Management
+Gross Pay: $₹8,333.33
+Tax: $₹1,666.67
+Net Pay: $₹6,666.67
+Pay Date: 02/10/2026

@@ -1,0 +1,7 @@
+Employee: Bob Sales
+ID: E002
+Department: Sales
+Gross Pay: $₹6,250.00
+Tax: $₹1,250.00
+Net Pay: $₹5,000.00
+Pay Date: 02/10/2026

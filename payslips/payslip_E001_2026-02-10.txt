@@ -1,0 +1,7 @@
+Employee: Alice Developer
+ID: E001
+Department: Information Technology
+Gross Pay: $₹2,375.00
+Tax: $₹522.50
+Net Pay: $₹1,852.50
+Pay Date: 02/10/2026
